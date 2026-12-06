@@ -211,16 +211,5 @@ environment = SubResource("Environment_tcot3")
 [node name="POP SOUND" type="AudioStreamPlayer2D" parent="." unique_id=497931919]
 stream = ExtResource("16_0j356")
 
-[node name="Noise" type="CheckButton" parent="." unique_id=745116131]
-layout_mode = 0
-offset_left = 14.0
-offset_top = 5.0
-offset_right = 138.0
-offset_bottom = 41.0
-scale = Vector2(3.6834064, 3.1683557)
-theme_override_fonts/font = ExtResource("4_mmaar")
-theme_override_font_sizes/font_size = 20
-text = "الضوضاء"
-
 [connection signal="pressed" from="ابدء" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="اخرج" to="." method="_on_button_2_pressed"]
