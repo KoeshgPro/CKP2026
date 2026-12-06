@@ -360,18 +360,17 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -217.0
+offset_left = -175.0
 offset_top = -80.0
-offset_right = 271.0
-offset_bottom = -18.0
+offset_right = 172.0
+offset_bottom = -26.0
 grow_horizontal = 2
 grow_vertical = 0
 theme_override_fonts/font = ExtResource("1_cob1i")
 theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_rr5v0")
 theme_override_styles/hover = ExtResource("5_gowvt")
-text = "التسجيل باستخدام جوجل
-(يرجى عدم استخدام المتصفح بالوقت الحالي)"
+text = "التسجيل باستخدام جوجل"
 
 [node name="Panel" type="Panel" parent="انشاء الحساب" unique_id=726545395]
 layout_mode = 1
@@ -391,6 +390,7 @@ texture = ExtResource("5_xtnqp")
 region_rect = Rect2(47.900024, 0, 159.2, 148)
 
 [node name="VS" parent="." unique_id=1982376811 instance=ExtResource("8_lqqbv")]
+visible = false
 layout_mode = 1
 
 [connection signal="pressed" from="CREATE/انشاء الحساب" to="CREATE" method="_on_register_button_pressed"]

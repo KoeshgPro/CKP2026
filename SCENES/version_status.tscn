@@ -26,7 +26,6 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="Version Status" type="Control" parent="." unique_id=566441798 node_paths=PackedStringArray("update_button", "skip")]
-visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -48,7 +47,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-color = Color(0.12156863, 0.16078432, 0.21568628, 0.6901961)
+color = Color(0.12156863, 0.16078432, 0.21568628, 0.3647059)
 
 [node name="هناك تحديث" type="RichTextLabel" parent="Version Status" unique_id=50026101]
 layout_mode = 0

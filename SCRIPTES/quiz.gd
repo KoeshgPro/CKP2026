@@ -18,7 +18,7 @@ func _ready():
 		question_label.text = "لا توجد أسئلة لهذا الامتحان!"
 		hide_buttons()
 
-func _process(delta):
+func _process(_delta):
 	if game_timer.time_left > 0:
 		question_label_2.text = "الوقت المتبقي: " + str(int(game_timer.time_left)) + " ثانية"
 	else:
@@ -211,6 +211,7 @@ func _on_button_pressed(button_index):
 	if current_questions.is_empty() or question_index >= current_questions.size():
 		return
 	if button_index == current_questions[question_index]["answer"]:
+		$Timer.start(31.0)
 		score += 1
 	question_index += 1
 	show_question()

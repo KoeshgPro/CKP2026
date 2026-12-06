@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="المبدع الصغير 2026"
+config/name="المبدع الصغير 2026 (4.7)"
 run/main_scene="uid://bhcku3g0t51ug"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 Global="*uid://uh5d1hx8fgbq"
 AcountSystem="*uid://v5t6i4wnwhrc"
 VersionStatus="*uid://23wyj5ajt5e2"
+Music="*uid://dcmalu1hnjhss"
 
 [display]
 

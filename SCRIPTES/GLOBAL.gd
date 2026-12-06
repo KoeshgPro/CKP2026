@@ -4,7 +4,8 @@ signal score_changed(new_score: int)
 
 var Score: int = 0
 var current_user: String = ""
-var exam_num: int = 1
+var exam_num: int = 0
+var noise = false
 
 func EXAM(_exam: int) -> void:
 	pass

@@ -248,7 +248,7 @@ func login_with_google() -> void:
 		"&response_type=code" + \
 		"&scope=email%20profile"
 		
-	OS.shell_open(auth_url)
+	open_webpage(auth_url)
 	set_process(true)
 
 func _process(_delta: float) -> void:
@@ -360,3 +360,8 @@ func _on_الغاء2_pressed() -> void:
 				child.text = ""
 			elif child is RichTextLabel and child.name == "الحالة":
 				child.text = ""
+func open_webpage(url: String) -> void:
+	if OS.has_feature("web"):
+		JavaScriptBridge.eval("window.open('%s', '_blank', 'noopener,noreferrer')" % url)
+	else:
+		OS.shell_open(url)

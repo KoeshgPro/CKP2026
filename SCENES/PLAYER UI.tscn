@@ -50,6 +50,7 @@ offset_left = 996.0
 offset_top = 508.0
 offset_right = 1133.0
 offset_bottom = 560.0
+theme_override_fonts/font = ExtResource("2_8ehsy")
 text = "تسجيل الخروج
 "
 

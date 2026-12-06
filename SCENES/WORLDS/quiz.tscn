@@ -264,10 +264,6 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 86.0
-offset_top = 21.0
-offset_right = -92.0
-offset_bottom = -17.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
@@ -381,10 +377,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -56.0
-offset_top = -133.0
-offset_right = 55.0
-offset_bottom = -41.0
+offset_left = -22.0
+offset_top = 236.0
+offset_right = 89.0
+offset_bottom = 301.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("2_ul2ka")
@@ -405,10 +401,10 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = 182.0
-offset_top = 579.0
-offset_right = 422.0
-offset_bottom = 642.0
+offset_left = 213.0
+offset_top = 561.0
+offset_right = 453.0
+offset_bottom = 624.0
 grow_horizontal = 2
 theme_override_fonts/font = ExtResource("2_ul2ka")
 theme_override_font_sizes/font_size = 40
@@ -420,7 +416,7 @@ environment = SubResource("Environment_gaqo3")
 [connection signal="pressed" from="Button" to="." method="_on_button_1_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
 [connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
-[connection signal="pressed" from="Button4" to="." method="_on_button_42_pressed"]
 [connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_42_pressed"]
 [connection signal="pressed" from="Button5" to="." method="skip_question"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

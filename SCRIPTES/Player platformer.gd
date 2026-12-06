@@ -16,6 +16,7 @@ func _ready():
 		react_node.hide()
 
 func _physics_process(delta):
+	print(where)
 	if Input.is_action_just_pressed("ui_cancel"):
 		get_tree().change_scene_to_file("res://SCENES/WORLDS/outside.tscn")
 		return
@@ -65,6 +66,8 @@ func _get_exam_id():
 	return (_get_current_level() - 1) * 4 + current_lesson
 
 func _set_lesson(lesson_id):
+	Global.exam_num = lesson_id
+	print(lesson_id)
 	current_lesson = lesson_id
 	where = lesson_id
 	if react_node:
